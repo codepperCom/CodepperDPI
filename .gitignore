@@ -1,0 +1,17 @@
+# derleme çıktıları
+bin/
+obj/
+/Codepper DPI/
+/dist/
+*.zip
+*.pdb
+
+# IDE
+.vs/
+*.user
+.idea/
+.vscode/
+
+# araçlar
+.claude/
+Thumbs.db

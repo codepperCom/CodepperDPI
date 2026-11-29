@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <!-- net48: Windows 10 ve 11'de hazır kurulu, ek kurulum istemez -->
+    <TargetFramework>net48</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>CodepperDPI</AssemblyName>
+    <RootNamespace>CodepperDPI</RootNamespace>
+    <Product>Codepper DPI</Product>
+    <Version>1.1.0</Version>
+    <ApplicationIcon>Assets\app.ico</ApplicationIcon>
+    <!-- NoAdmin yalnızca arayüz görüntüsü almak için; gerçek derleme yönetici izni ister -->
+    <ApplicationManifest Condition="'$(NoAdmin)' != 'true'">app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Resource Include="Assets\logo.png" />
+    <Resource Include="Assets\app.ico" />
+    <None Include="engine\**" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="kur.bat;kaldir.bat" CopyToOutputDirectory="PreserveNewest" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.ServiceProcess" />
+  </ItemGroup>
+</Project>
