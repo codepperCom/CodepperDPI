@@ -12,7 +12,7 @@ Türkiye'de engelli siteleri ve uygulamaları (Discord dahil) tek tuşla açan, 
 - Açtıktan sonra kendi kendini test eder, çalışıyor/çalışmıyor diye gösterir.
 - İsteğe bağlı "Windows açılışında başlat".
 - Kapatınca ve çıkınca her şeyi eski haline döndürür (motor durur, DNS geri alınır).
-
+ 
 ## Kapsam dışı
 - Kurulum sihirbazı, otomatik güncelleme.
 - Site listesi düzenleme ekranı.
